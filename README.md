@@ -2,7 +2,7 @@
 
 An autonomous line-following robot built solo for the **Expelliarmus 2024-2025** national-level technical event at Kongu Engineering College (Robotics Club of KEC), 11 March 2025.
 
-> **Note:** this is a re-created version of the program. The original competition code was lost, so `line_follower.ino` is rebuilt from the same hardware and logic. Check the wiring and tune the gains on your own robot.
+> **Note:** check the wiring and tune the gains on your own robot. The program was rebuilt for this hardware.
 
 ## Hardware
 

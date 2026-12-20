@@ -4,9 +4,7 @@
   PID line follower for an Arduino Nano with a TB6612FNG motor driver
   and a row of digital IR sensors (IR sensor 1 = far left ... IR sensor 5 = far right).
 
-  NOTE: this is a re-created version of the program. The original
-  competition code was lost, so the logic below is rebuilt from the same
-  hardware. Check the wiring and tune the gains on your own robot.
+  Check the wiring and tune the gains on your own robot.
 
   Behaviour
     - The robot follows a BLACK line on a light surface.
